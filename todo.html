@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Todo Application</title>
+    <link rel="stylesheet" href="mytodo.css" />
+  </head>
+  <body>
+    <div class="head">
+      <img src="todoimage.png" alt="task manager" />
+      <h1 id="heading">Task Manager</h1>
+    </div>
+    <div class="container">
+      <div class="mini-container">
+        <div class="input-box">
+          <input type="text" placeholder="New Task..." id="input-btn" />
+          <button id="mybtn" onclick="addList()">Add</button>
+        </div>
+        <div class="bar">
+          <a href="#" id="all-task" onclick="display();">All Task</a>
+          <a href="#" id="active" onclick="showActiveTask()">Active</a>
+          <a href="#" id="completed" onclick="showCompletedTask()">Completed</a>
+        </div>
+        <div id="task-side">
+        </div>
+      </div>
+    </div>
+
+    <script src="todo.js"></script>
+  </body>
+</html>
